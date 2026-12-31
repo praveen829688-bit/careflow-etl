@@ -1,0 +1,137 @@
+run_id,claim_id,patient_id,department,bill_amount,rejection_reason,rejected_at
+3de40d4b,CLM-5003,P-1425,Nephrology,140822.96,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-5034,P-1370,Pediatrics,25389.69,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-5040,P-1295,Nephrology,-175279.75,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-5068,,Pulmonology,128690.18,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-5094,P-1088,Emergency Care,-207207.2,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-5095,P-1486,Emergency Care,-55594.01,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-5106,P-1286,Pediatrics,-149591.11,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-5143,P-1236,Pediatrics,-50235.31,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-5156,,Pediatrics,80101.28,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-5162,,Gastroenterology,8775.62,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-5166,,Cardiology,96023.37,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-5176,P-1068,Orthopedics,-112722.48,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-5180,,General Medicine,147513.54,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-5187,P-1299,Nephrology,-226638.98,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-5204,P-1351,Gastroenterology,-206574.03,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-5264,P-1091,General Medicine,-198490.45,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-5267,P-1413,Neurology,47590.37,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-5345,,Gastroenterology,29634.4,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-5359,P-1147,Nephrology,30552.91,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-5362,P-1200,General Medicine,196240.08,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-5396,P-1481,Pediatrics,187753.37,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-5428,P-1248,General Medicine,-115123.62,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-5450,P-1108,Neurology,27932.89,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-5455,,Orthopedics,92788.0,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-5481,P-1286,Nephrology,175024.11,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-5502,,Cardiology,227415.13,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-5505,P-1023,Oncology,73163.25,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-5508,P-1273,Orthopedics,-125156.2,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-5574,,Oncology,240819.27,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-5585,,Pulmonology,152129.39,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-5598,,Pediatrics,243371.56,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-5612,P-1323,Pediatrics,-217451.4,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-5619,P-1500,Emergency Care,82181.57,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-5668,P-1237,Emergency Care,49641.54,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-5669,,Emergency Care,139227.45,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-5690,P-1057,Pulmonology,187945.68,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-5706,P-1014,Pediatrics,107755.57,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-5746,P-1466,Pediatrics,237130.36,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-5774,P-1070,Cardiology,-200832.37,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-5792,,Neurology,53453.68,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-5827,P-1198,Orthopedics,-81400.75,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-5830,P-1277,Neurology,233627.03,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-5838,,Emergency Care,47524.79,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-5840,P-1047,Emergency Care,-199019.48,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-5845,P-1349,Pulmonology,230093.69,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-5864,,Gastroenterology,182619.53,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-5881,,Emergency Care,185572.01,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-5891,,General Medicine,163296.77,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-5916,P-1041,Cardiology,-124694.36,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-5919,,General Medicine,96556.62,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-5930,P-1357,Cardiology,-227364.5,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-5976,P-1066,Emergency Care,-43690.46,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-5979,P-1311,Pulmonology,-170103.27,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-6006,P-1057,General Medicine,-37083.28,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-6031,,Neurology,75774.88,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-6058,,Orthopedics,216477.71,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-6063,P-1100,Oncology,-23674.06,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-6065,P-1124,Oncology,140551.24,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-6068,P-1414,Neurology,-196056.63,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-6100,P-1430,Nephrology,-5997.81,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-6105,P-1105,Orthopedics,-109981.05,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-6150,P-1305,Pediatrics,5241.55,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-6152,,Gastroenterology,66761.48,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-6168,P-1258,Pediatrics,-107640.6,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-6174,,Oncology,121389.23,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-6202,P-1307,Emergency Care,-119905.16,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-6203,P-1116,Pediatrics,-77820.4,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-6215,P-1031,Oncology,123885.8,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-6218,P-1372,Emergency Care,107611.81,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-6221,P-1144,Oncology,-190121.41,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-6228,P-1500,Oncology,207783.42,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-6283,,Pediatrics,82146.32,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-6297,P-1076,Neurology,214907.38,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-6306,P-1252,Neurology,-214984.84,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-6338,P-1197,Gastroenterology,161916.14,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-6344,P-1214,Cardiology,-76444.0,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-6354,,Nephrology,83900.48,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-6358,P-1320,Emergency Care,-89390.33,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-6370,P-1429,Pediatrics,-115930.94,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-6372,P-1062,Emergency Care,176543.41,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-6379,P-1080,Neurology,-75159.89,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-6386,P-1139,Pulmonology,182901.89,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-6417,,Cardiology,75515.31,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-6433,,Pulmonology,148641.79,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-6463,P-1288,Emergency Care,150590.68,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-6485,P-1033,Pediatrics,-71261.69,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-6513,,Nephrology,207232.22,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-6542,P-1354,General Medicine,-231896.44,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-6595,,Neurology,82508.06,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-6602,P-1377,Oncology,217796.52,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-6612,P-1337,Orthopedics,-72576.47,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-6638,P-1068,Emergency Care,-110143.35,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-6664,P-1199,Pediatrics,48465.13,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-6690,P-1368,Nephrology,-229848.83,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-6735,P-1473,Pediatrics,-112825.12,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-6781,,Cardiology,170513.07,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-6793,P-1102,Neurology,-19706.04,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-6794,,Oncology,41943.07,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-6805,,Neurology,243260.45,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-6810,P-1467,Orthopedics,202845.69,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-6814,P-1188,Oncology,-143438.05,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-6824,P-1175,Pulmonology,-75519.94,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-6859,P-1243,Neurology,-33252.0,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-6868,,Cardiology,235213.41,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-6919,,Pulmonology,196712.9,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-6920,P-1137,Neurology,-31185.13,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-7018,P-1203,Gastroenterology,-131530.23,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-7040,P-1028,Orthopedics,85160.5,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-7069,P-1472,Neurology,241017.3,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-7071,P-1009,Orthopedics,-115714.19,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-7076,,Cardiology,190542.72,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-7077,P-1484,Pediatrics,110008.37,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-7096,,Neurology,83743.61,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-7102,,Cardiology,22011.24,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-7123,P-1346,Pediatrics,224229.27,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-7131,P-1292,Oncology,-172733.43,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-7135,,Neurology,58117.37,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-7224,P-1104,Orthopedics,-156191.67,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-7249,P-1357,Pediatrics,58108.94,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-7250,P-1152,Neurology,-102774.96,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-7251,,Oncology,48946.78,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-7271,P-1052,Neurology,240038.34,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-7289,P-1174,Orthopedics,178724.33,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-7292,,Nephrology,133588.51,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-7297,P-1367,Nephrology,23024.89,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-7362,P-1498,Pediatrics,-146010.06,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-7387,,Neurology,106237.81,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-7404,,Pediatrics,37148.12,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-7418,,Nephrology,31630.24,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-7428,P-1238,Nephrology,-125047.97,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-7440,P-1279,Orthopedics,120206.94,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-7453,P-1032,Gastroenterology,57575.18,Discharge date before admission date,2026-12-31 09:17:03
+3de40d4b,CLM-7473,,Nephrology,243337.38,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-7490,P-1100,Neurology,-236362.1,Invalid negative or null bill_amount,2026-12-31 09:17:03
+3de40d4b,CLM-7491,,Nephrology,208259.82,Missing patient_id,2026-12-31 09:17:03
+3de40d4b,CLM-7496,,Neurology,210267.07,Missing patient_id,2026-12-31 09:17:03
